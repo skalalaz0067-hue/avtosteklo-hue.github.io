@@ -1,0 +1,554 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Замена автостёкол Алматы | Профессиональная установка</title>
+
+<meta name="description" content="Профессиональная замена лобовых, боковых и задних автостёкол в Алматы. Установка стёкол на легковые и грузовые автомобили.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10151b;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    background: #080d12;
+    padding: 22px 0;
+    border-bottom: 1px solid #303943;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #f5b942;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f5b942;
+}
+
+.hero {
+    padding: 100px 0;
+    background: linear-gradient(120deg, #101820, #26333e);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #f5b942;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #c5cbd1;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 28px;
+    background: #f5b942;
+    color: #10151b;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 38px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section-description {
+    color: #aeb8c2;
+    text-align: center;
+    margin-bottom: 45px;
+    line-height: 1.6;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: #1b252e;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #303943;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #f5b942;
+}
+
+.service-card h3 {
+    color: #f5b942;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #b7c0c8;
+    line-height: 1.6;
+}
+
+.about {
+    background: #17212a;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #bdc6ce;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.advantages {
+    margin-top: 25px;
+}
+
+.advantages div {
+    margin-bottom: 15px;
+    color: #f5b942;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.gallery-item {
+    background: #1b252e;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    padding: 20px;
+    color: #f5b942;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.step {
+    background: #1b252e;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.step h3 {
+    color: #f5b942;
+    margin-bottom: 12px;
+}
+
+.step p {
+    color: #bdc6ce;
+    line-height: 1.6;
+}
+
+.contact {
+    background: linear-gradient(120deg, #f5b942, #d99522);
+    color: #10151b;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.contact .btn {
+    background: #10151b;
+    color: white;
+}
+
+footer {
+    background: #080d12;
+    padding: 30px 0;
+    text-align: center;
+    color: #9ca8b2;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 16px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 100;
+    box-shadow: 0 5px 20px #0008;
+}
+
+@media(max-width: 768px) {
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container header-content">
+
+<div class="logo">
+AUTOGLASS ALMATY
+</div>
+
+<nav>
+<a href="#services">Услуги</a>
+<a href="#about">О нас</a>
+<a href="#works">Работы</a>
+<a href="#contact">Контакты</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+
+<div class="hero-content">
+
+<h1>
+Профессиональная<br>
+<span>замена автостёкол</span><br>
+в Алматы
+</h1>
+
+<p>
+Замена лобовых, боковых и задних стёкол.
+Профессиональная установка автостёкол
+на легковые и грузовые автомобили.
+</p>
+
+<a class="btn"
+href="https://wa.me/77066325338">
+ЗАКАЗАТЬ В WHATSAPP
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+
+<h2 class="section-title">Наши услуги</h2>
+
+<p class="section-description">
+Полный комплекс услуг по замене автомобильных стёкол.
+</p>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Лобовые стёкла</h3>
+<p>
+Замена лобовых стёкол различных марок автомобилей.
+Подбор стёкол с датчиками, обогревом и проекцией.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Боковые стёкла</h3>
+<p>
+Замена повреждённых боковых стёкол.
+Аккуратный монтаж и установка.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Задние стёкла</h3>
+<p>
+Замена задних автомобильных стёкол
+с учётом особенностей автомобиля.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Грузовые автомобили</h3>
+<p>
+Замена лобовых и боковых стёкол
+на грузовых автомобилях.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Подбор автостёкол</h3>
+<p>
+Подбор подходящего стекла по марке,
+модели, году выпуска и комплектации.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Профессиональная установка</h3>
+<p>
+Качественный монтаж с соблюдением
+технологии установки автомобильных стёкол.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container about-content">
+
+<div>
+<h2>Почему выбирают нас?</h2>
+
+<p>
+Мы специализируемся на замене автомобильных стёкол
+и уделяем особое внимание качеству установки.
+</p>
+
+<div class="advantages">
+<div>✓ Профессиональный монтаж</div>
+<div>✓ Легковые и грузовые автомобили</div>
+<div>✓ Подбор стекла под комплектацию</div>
+<div>✓ Аккуратная работа</div>
+<div>✓ Предварительное согласование стоимости</div>
+</div>
+</div>
+
+<div>
+<h2>Ваш автомобиль в надёжных руках</h2>
+
+<p>
+Отправьте фотографию автомобиля в WhatsApp.
+Мы уточним необходимые характеристики стекла,
+подберём подходящий вариант и рассчитаем стоимость.
+</p>
+
+<a class="btn" href="https://wa.me/77066325338">
+УЗНАТЬ СТОИМОСТЬ
+</a>
+</div>
+
+</div>
+</section>
+
+<section id="works">
+<div class="container">
+
+<h2 class="section-title">Примеры наших работ</h2>
+
+<p class="section-description">
+Реальные автомобили из нашего портфолио.
+</p>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img src="assets/work-pajero.jpg" alt="Mitsubishi Pajero">
+<h3>Mitsubishi Pajero</h3>
+</div>
+
+<div class="gallery-item">
+<img src="assets/work-lexus.jpg" alt="Lexus">
+<h3>Lexus</h3>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<h2 class="section-title">Как заказать?</h2>
+
+<p class="section-description">
+Всего три простых шага.
+</p>
+
+<div class="steps">
+
+<div class="step">
+<h3>01. Заявка</h3>
+<p>
+Напишите нам в WhatsApp
+и укажите марку автомобиля.
+</p>
+</div>
+
+<div class="step">
+<h3>02. Подбор</h3>
+<p>
+Уточним комплектацию,
+подберём стекло и согласуем стоимость.
+</p>
+</div>
+
+<div class="step">
+<h3>03. Установка</h3>
+<p>
+Согласуем удобное время
+и выполним замену стекла.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2>Нужно заменить автостекло?</h2>
+
+<p>
+Свяжитесь с нами прямо сейчас.
+Рассчитаем стоимость замены вашего стекла.
+</p>
+
+<a class="btn"
+href="https://wa.me/77066325338?text=Здравствуйте!%20Хочу%20заменить%20автостекло.">
+НАПИСАТЬ В WHATSAPP
+</a>
+
+</div>
+
+</section>
+
+<footer>
+<div class="container">
+
+<p>AUTOGLASS ALMATY</p>
+<p>Профессиональная замена автомобильных стёкол</p>
+<p>Алматы | +7 706 632-53-38</p>
+<p>© 2026 Все права защищены</p>
+
+</div>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/77066325338"
+target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
